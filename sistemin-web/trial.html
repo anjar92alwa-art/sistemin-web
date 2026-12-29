@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Coba Gratis 14 Hari — Sistemkan</title>
-<meta name="description" content="Pilih aplikasi Sistemkan yang ingin dicoba: gudang, produksi, penjualan, HRD, R&D, atau Rekapin. Gratis 14 hari dengan data usaha Anda sendiri.">
+<meta name="description" content="Pilih aplikasi Sistemkan yang ingin dicoba: gudang, produksi, penjualan, HRD, R&D, atau Sistemkan PO. Gratis 14 hari dengan data usaha Anda sendiri.">
 <meta name="theme-color" content="#15201C">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2048 2048"%3E%3Crect width="2048" height="2048" rx="440" fill="#17211D"/%3E%3Cg transform="translate(780.64,1672.0) scale(0.72,-0.72)"%3E%3Cpath fill="#FFFFFF" d="M128 0H428V1118H128Z"/%3E%3Cpath d="M73.0 1535 L283.0 1340 L618.0 1770" fill="none" stroke="#F97316" stroke-width="240" stroke-linecap="round" stroke-linejoin="round"/%3E%3C/g%3E%3C/svg%3E">
 <link rel="icon" type="image/png" href="favicon.png">
@@ -111,7 +111,7 @@ footer{border-top:1px solid var(--line);padding:20px 0 32px;font-size:14px;color
 <label class="app"><input type="checkbox" name="modul" value="penjualan"><span class="card"><span class="box"></span><span><h3>Penjualan</h3><p>Harga bertingkat, penjualan per saluran, laba kotor.</p></span></span></label>
 <label class="app"><input type="checkbox" name="modul" value="hrd"><span class="card"><span class="box"></span><span><h3>HRD &amp; Gaji</h3><p>Absensi, hasil borongan, slip gaji mingguan.</p></span></span></label>
 <label class="app"><input type="checkbox" name="modul" value="rnd"><span class="card"><span class="box"></span><span><h3>R&amp;D / Sampel</h3><p>Daftar sampel, biaya sampel, status ACC buyer.</p></span></span></label>
-<label class="app"><input type="checkbox" name="modul" value="rekapin"><span class="card"><span class="box"></span><span><h3>Rekapin</h3><p>Chat WhatsApp jadi pesanan, rekap PO per reseller.</p><span class="tag">Untuk agen &amp; reseller</span></span></span></label>
+<label class="app"><input type="checkbox" name="modul" value="rekapin"><span class="card"><span class="box"></span><span><h3>Sistemkan PO</h3><p>Chat WhatsApp jadi pesanan, rekap PO per reseller.</p><span class="tag">Untuk agen &amp; reseller</span></span></span></label>
 </div>
 <p class="err" id="eApps">Pilih minimal satu aplikasi.</p>
 </section>
@@ -160,7 +160,7 @@ footer{border-top:1px solid var(--line);padding:20px 0 32px;font-size:14px;color
 (function () {
   var ENDPOINT = 'https://script.google.com/macros/s/AKfycbzmAiRqB0YdypfKa5vlx3ZWhNytuDCdoocMhU_kqhU3646A2dOBWfJQbETFkchLDOHN/exec';
   var WA = '6282261612299';
-  var NAMA_APP = { gudang: 'Gudang', produksi: 'Produksi', penjualan: 'Penjualan', hrd: 'HRD & Gaji', rnd: 'R&D / Sampel', rekapin: 'Rekapin' };
+  var NAMA_APP = { gudang: 'Gudang', produksi: 'Produksi', penjualan: 'Penjualan', hrd: 'HRD & Gaji', rnd: 'R&D / Sampel', rekapin: 'Sistemkan PO' };
   var f = document.getElementById('f');
   function $(id) { return document.getElementById(id); }
   function boxes() { return Array.prototype.slice.call(document.querySelectorAll('input[name=modul]')); }
